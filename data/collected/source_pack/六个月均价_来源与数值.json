@@ -1,0 +1,86 @@
+{
+  "original_unit": "元/兆瓦时",
+  "conversion": "元/千瓦时=元/兆瓦时÷1000",
+  "retrieved": "2026-11-24",
+  "data": [
+    {
+      "month": "2025-11",
+      "offshore": 161.166,
+      "other_wind": 212.469,
+      "solar": 102.596,
+      "source_type": "公告正文转载",
+      "source_url": "https://shoudian.bjx.com.cn/html/20251223/1476049.shtml",
+      "source_publisher": "北极星电力市场网（来源：广东电力交易中心）",
+      "month_original_notice_obtained": true,
+      "offshore_cny_kwh": 0.161166,
+      "other_wind_cny_kwh": 0.212469,
+      "solar_cny_kwh": 0.102596
+    },
+    {
+      "month": "2025-12",
+      "offshore": 230.642,
+      "other_wind": 277.867,
+      "solar": 160.673,
+      "source_type": "公告正文转载",
+      "source_url": "https://shoudian.bjx.com.cn/html/20260116/1480065.shtml",
+      "source_publisher": "北极星电力市场网（来源：广东电力交易中心）",
+      "month_original_notice_obtained": true,
+      "offshore_cny_kwh": 0.230642,
+      "other_wind_cny_kwh": 0.277867,
+      "solar_cny_kwh": 0.160673
+    },
+    {
+      "month": "2026-01",
+      "offshore": 218.24,
+      "other_wind": 267.68,
+      "solar": 170.151,
+      "source_type": "历史汇总图核读",
+      "source_url": "https://finance.sina.com.cn/wm/2026-04-20/doc-inhvcvtw3787930.shtml",
+      "source_publisher": "北极星电力市场网汇总，新浪转载",
+      "month_original_notice_obtained": false,
+      "image_url": "https://n.sinaimg.cn/spider20260420/131/w1080h651/20260420/5ed8-6de0c0540430eb4530f8bffd6d8cb9d7.png",
+      "offshore_cny_kwh": 0.21824,
+      "other_wind_cny_kwh": 0.26768,
+      "solar_cny_kwh": 0.170151
+    },
+    {
+      "month": "2026-04",
+      "offshore": 406.301,
+      "other_wind": 504.68,
+      "solar": 351.098,
+      "source_type": "公告正文转载",
+      "source_url": "https://shoudian.bjx.com.cn/html/20260518/1496062.shtml",
+      "source_publisher": "北极星电力市场网（来源：广东电力交易中心）",
+      "month_original_notice_obtained": true,
+      "offshore_cny_kwh": 0.406301,
+      "other_wind_cny_kwh": 0.50468,
+      "solar_cny_kwh": 0.351098
+    },
+    {
+      "month": "2026-05",
+      "offshore": 324.98,
+      "other_wind": 329.804,
+      "solar": 279.235,
+      "source_type": "公告正文转载",
+      "source_url": "https://shoudian.bjx.com.cn/html/20260616/1500178.shtml",
+      "source_publisher": "北极星电力市场网（来源：广东电力交易中心）",
+      "month_original_notice_obtained": true,
+      "offshore_cny_kwh": 0.32498,
+      "other_wind_cny_kwh": 0.329804,
+      "solar_cny_kwh": 0.279235
+    },
+    {
+      "month": "2026-10",
+      "offshore": 317.009,
+      "other_wind": 427.429,
+      "solar": 262.309,
+      "source_type": "公告正文转载",
+      "source_url": "https://shoudian.bjx.com.cn/html/20261116/1520254.shtml",
+      "source_publisher": "北极星电力市场网（来源：广东电力交易中心）",
+      "month_original_notice_obtained": true,
+      "offshore_cny_kwh": 0.317009,
+      "other_wind_cny_kwh": 0.427429,
+      "solar_cny_kwh": 0.262309
+    }
+  ]
+}
