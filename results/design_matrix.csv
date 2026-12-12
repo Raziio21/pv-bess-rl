@@ -1,0 +1,13 @@
+design,meter,value_mcny,stored_mwh_yr,breakeven,overlap_mwh
+No support,Generation meter,3.066084225977747,11361.309121864235,924.923841827133,0.0
+No support,"Export meter, discharge counts",3.066084225977747,11361.309121864235,924.923841827133,0.0
+No support,"Export meter, discharge excluded",3.066084225977747,11361.309121864235,924.923841827133,0.0
+Monthly reference,Generation meter,3.0995297035298,11420.724730587322,933.4493646147798,0.0
+Monthly reference,"Export meter, discharge counts",2.9929381266475823,10976.149128539222,900.1041214676261,0.0
+Monthly reference,"Export meter, discharge excluded",2.1509961635241184,7782.857292468619,644.4183046559837,0.0
+Hourly reference,Generation meter,3.0995297035298,11420.724730587322,933.4493646147798,0.0
+Hourly reference,"Export meter, discharge counts",0.8729211863986358,6331.905644520479,338.45287553852205,0.0
+Hourly reference,"Export meter, discharge excluded",2.250197354199924,8996.312689048138,694.7979999565725,-1.4530389746565757e-14
+"Monthly, suspended at negative prices",Generation meter,3.066084225977747,11361.309121864235,924.923841827133,0.0
+"Monthly, suspended at negative prices","Export meter, discharge counts",3.1192549685092805,11129.021351771557,930.5728900271125,0.0
+"Monthly, suspended at negative prices","Export meter, discharge excluded",2.2639837290056826,7833.245030601227,669.5828824023951,0.0

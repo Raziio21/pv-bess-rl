@@ -1,0 +1,13 @@
+month,days,net_cny_day,net_cal_cny_day,segment
+1,31,6142.140302693271,6142.140302693271,"2026 main sample, nodal reference, two-settlement"
+2,28,3164.2393091532217,3164.2393091532217,"2026 main sample, nodal reference, two-settlement"
+3,31,3185.916439647003,3185.916439647003,"2026 main sample, nodal reference, two-settlement"
+4,30,4440.043375006552,4440.043375006552,"2026 main sample, nodal reference, two-settlement"
+5,31,1473.385928575807,1473.385928575807,"2026 main sample, nodal reference, two-settlement"
+6,30,576.236037279023,576.236037279023,"2026 main sample, nodal reference, two-settlement"
+7,31,305.482376619549,305.482376619549,"2026 main sample, nodal reference, two-settlement"
+8,31,361.56360330648937,361.56360330648937,"2026 main sample, nodal reference, two-settlement"
+9,30,3447.897893574195,3447.897893574195,"2026 extension, exchange DA curve, DA-settled + 2026 main sample, nodal reference, two-settlement"
+10,31,6166.2840006377255,6166.2840006377255,"2026 extension, exchange DA curve, DA-settled"
+11,30,3866.4507361219626,3865.7973238873205,"2025 comparison sample, user-side price, two-settlement + 2026 extension, exchange DA curve, DA-settled"
+12,31,3122.6806334095727,3121.8799440675116,"2025 comparison sample, user-side price, two-settlement"
