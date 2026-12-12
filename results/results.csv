@@ -1,0 +1,1 @@
+run_id,date,git_commit,dataset,region,train_period,test_period,method,seed,config_file,pv_mw,bess_mw,bess_mwh,deg_cost_per_mwh,allow_grid_charging,mech_ratio,strike,spot_revenue,cfd_payment,deg_cost,total_net,gap_to_pf_pct,curtail_pct,eq_cycles,npv,irr,payback_years,notes
