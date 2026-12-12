@@ -1,0 +1,46 @@
+# 各省规则参数。价格单位：元/MWh。来源与核实状态见 docs/p2_progress.md。
+
+guangdong:
+  # 2025-11-01 起现货申报/出清限价（据经济日报报道，未读到细则原文）
+  spot_price_floor: -50
+  spot_price_cap: 1800
+  all_in_market_from: "2025-11-01"
+  price_taker_settlement: "所在节点实时市场分时价格"
+  cfd_volume_rule: proportional     # 机制电量 = 当月实际上网电量 × 机制电量比例
+  cfd_reference: "月度发电侧实时市场同类型电源加权平均价"
+  existing:                         # 2025-06-01 前投产
+    strike: 453
+    ratio_cap_below_110kv: 1.00
+    ratio_cap_central_pv_110kv_plus_from_2025: 0.50
+    ratio_cap_other: 0.70
+  new_central_pv:                   # 集中式光伏、陆上风电不参与机制电量竞价
+    in_mechanism: false
+  new_distributed_pv:
+    term_years: 12
+    bid_floor: 200
+    bid_cap: 400
+    strike_2025_auction: 360        # 2025-12-12 首轮竞价出清
+    ratio_cap_below_110kv: 0.80
+    ratio_cap_other_2026: 0.70
+
+shandong:
+  spot_price_floor: -100            # 2022-2024 样本期，现行值待核实
+  spot_price_cap: 1500
+  cfd_volume_rule: fixed_volume
+  existing_strike: 394.9
+  new_pv:
+    term_years: 10
+    bid_floor_2025: 123
+    bid_cap_2025: 350
+    strike: null                    # 待核实
+    mech_ratio: 0.80
+
+shanxi:
+  spot_price_floor: 0               # 2022-2024 样本期，现行值待核实
+  spot_price_cap: 1500
+  new_pv:
+    term_years: 10
+    bid_floor_2026: 200
+    bid_cap_2026: 320
+    strike: null                    # 待核实
+    mech_ratio: 0.80
