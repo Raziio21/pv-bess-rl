@@ -1,0 +1,13 @@
+# 复现环境（作者环境：Python 3.13）
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+pvlib>=0.11
+matplotlib>=3.8
+openpyxl>=3.1      # 读取实测 15 分钟出力 xlsx（real15.py）
+scikit-learn>=1.4  # 日前电价预测（scripts/extra/da_forecast.py）
+chinesecalendar>=1.9  # 节假日特征（同上）
+# 仅附录 B（强化学习）需要：
+gymnasium>=1.0
+torch>=2.3
+stable-baselines3>=2.3
